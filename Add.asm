@@ -1,12 +1,9 @@
-@R0
-D=M
 
-@R1
-D=D+M
+// Computes R0 = 2 + 3  (R0 refers to RAM[0])
 
-@R2
+@2
+D=A
+@3
+D=D+A
+@0
 M=D
-
-(END)
-@END
-0;JMP
